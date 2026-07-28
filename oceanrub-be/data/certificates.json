@@ -1,0 +1,378 @@
+[
+  {
+    "certNo": "TC-D-0004-26",
+    "certDate": "28.07.2026",
+    "refNo": "2304-26",
+    "poRefDate": "441266000726 dated 27.04.2026",
+    "customerName": "M/s ALI & SONS OIL-FIELD SUPPLIES & SERVICES\nCOMPANY OWNED BY ALI & SONS HOLDING COMPANY\nPO.BOX: 915, ABU DHABI,\nUNITED ARAB EMIRATES.",
+    "itemName": "Stripper Rubber",
+    "sizeQty": "OD350mm×265mmHtx ID 80 - 04 Pcs",
+    "identNumber": "104815 : 1 to 4",
+    "specification": "ASTM D 2000 M5AA 710 A13 B33 G21",
+    "tempCapability": "-30°C to +80°C",
+    "soRefNo": "104815",
+    "doRefDate": "80135287 dt: 07.05.2026",
+    "selectedCompoundId": "comp-orf-ai052",
+    "compoundName": "AI052 FB: 5792",
+    "polymer": "Synthetic / Nitrile Elastomer (BS EN 10204 3.1)",
+    "shelfLife": "As per QF-QC-070; Rev.2",
+    "properties": [
+      {
+        "id": "p1",
+        "description": "1.0 Hardness.",
+        "testMethod": "ISO 7619",
+        "unit": "Shore A",
+        "specification": "70±5",
+        "observedValue": "71"
+      },
+      {
+        "id": "p2",
+        "description": "2.0 Tensile Strength, min.",
+        "testMethod": "ISO 37",
+        "unit": "MPa",
+        "specification": "10",
+        "observedValue": "11.42"
+      },
+      {
+        "id": "p3",
+        "description": "3.0 Elongation at Break, min.",
+        "testMethod": "ISO 37",
+        "unit": "%",
+        "specification": "250",
+        "observedValue": "458.7"
+      },
+      {
+        "id": "p4",
+        "description": "4.0 Compression set, Max. (22 hrs @ 70°C)",
+        "testMethod": "ISO 815",
+        "unit": "%",
+        "specification": "35",
+        "observedValue": "22.92"
+      },
+      {
+        "id": "p5",
+        "description": "5.0 Accelerated ageing resistance (70hrs @ 70°C)",
+        "testMethod": "ISO 188",
+        "unit": "—",
+        "specification": "—",
+        "observedValue": "—"
+      },
+      {
+        "id": "p5_1",
+        "description": "  5.1 Change in Hardness, Max.",
+        "testMethod": "ISO 7619",
+        "unit": "Shore A",
+        "specification": "+10",
+        "observedValue": "+3"
+      },
+      {
+        "id": "p5_2",
+        "description": "  5.2 Change in Tensile Strength, Max.",
+        "testMethod": "ISO 37",
+        "unit": "%",
+        "specification": "-25",
+        "observedValue": "-1.48"
+      },
+      {
+        "id": "p5_3",
+        "description": "  5.3 Change in Elongation @ break, Max.",
+        "testMethod": "ISO 37",
+        "unit": "%",
+        "specification": "-25",
+        "observedValue": "-11.53"
+      },
+      {
+        "id": "p6",
+        "description": "6.0 Tear Strength, Min.",
+        "testMethod": "ISO 34-1 Die C",
+        "unit": "kN/m",
+        "specification": "26",
+        "observedValue": "36.8"
+      }
+    ],
+    "id": "mtc-1785251721149",
+    "createdAt": "2026-07-28T15:15:21.149Z"
+  },
+  {
+    "certNo": "TC-D-0003-26",
+    "certDate": "28.07.2026",
+    "refNo": "2304-26",
+    "poRefDate": "441266000726 dated 27.04.2026",
+    "customerName": "M/s ALI & SONS OIL-FIELD SUPPLIES & SERVICES\nCOMPANY OWNED BY ALI & SONS HOLDING COMPANY\nPO.BOX: 915, ABU DHABI,\nUNITED ARAB EMIRATES.",
+    "itemName": "Stripper Rubber",
+    "sizeQty": "OD350mm×265mmHtx ID 80 - 04 Pcs",
+    "identNumber": "104815 : 1 to 4",
+    "specification": "ASTM D 2000 M5AA 710 A13 B33 G21",
+    "tempCapability": "-30°C to +80°C",
+    "soRefNo": "104815",
+    "doRefDate": "80135287 dt: 07.05.2026",
+    "selectedCompoundId": "comp-orf-ai052",
+    "compoundName": "AI052 FB: 5792",
+    "polymer": "Synthetic / Nitrile Elastomer (BS EN 10204 3.1)",
+    "shelfLife": "As per QF-QC-070; Rev.2",
+    "properties": [
+      {
+        "id": "p1",
+        "description": "1.0 Hardness.",
+        "testMethod": "ISO 7619",
+        "unit": "Shore A",
+        "specification": "70±5",
+        "observedValue": "71"
+      },
+      {
+        "id": "p2",
+        "description": "2.0 Tensile Strength, min.",
+        "testMethod": "ISO 37",
+        "unit": "MPa",
+        "specification": "10",
+        "observedValue": "11.42"
+      },
+      {
+        "id": "p3",
+        "description": "3.0 Elongation at Break, min.",
+        "testMethod": "ISO 37",
+        "unit": "%",
+        "specification": "250",
+        "observedValue": "458.7"
+      },
+      {
+        "id": "p4",
+        "description": "4.0 Compression set, Max. (22 hrs @ 70°C)",
+        "testMethod": "ISO 815",
+        "unit": "%",
+        "specification": "35",
+        "observedValue": "22.92"
+      },
+      {
+        "id": "p5",
+        "description": "5.0 Accelerated ageing resistance (70hrs @ 70°C)",
+        "testMethod": "ISO 188",
+        "unit": "—",
+        "specification": "—",
+        "observedValue": "—"
+      },
+      {
+        "id": "p5_1",
+        "description": "  5.1 Change in Hardness, Max.",
+        "testMethod": "ISO 7619",
+        "unit": "Shore A",
+        "specification": "+10",
+        "observedValue": "+3"
+      },
+      {
+        "id": "p5_2",
+        "description": "  5.2 Change in Tensile Strength, Max.",
+        "testMethod": "ISO 37",
+        "unit": "%",
+        "specification": "-25",
+        "observedValue": "-1.48"
+      },
+      {
+        "id": "p5_3",
+        "description": "  5.3 Change in Elongation @ break, Max.",
+        "testMethod": "ISO 37",
+        "unit": "%",
+        "specification": "-25",
+        "observedValue": "-11.53"
+      },
+      {
+        "id": "p6",
+        "description": "6.0 Tear Strength, Min.",
+        "testMethod": "ISO 34-1 Die C",
+        "unit": "kN/m",
+        "specification": "26",
+        "observedValue": "36.8"
+      }
+    ],
+    "id": "mtc-1785251588005",
+    "createdAt": "2026-07-28T15:13:08.005Z"
+  },
+  {
+    "certNo": "TC-D-0002-26",
+    "certDate": "28.07.2026",
+    "refNo": "2304-26",
+    "poRefDate": "441266000726 dated 27.04.2026",
+    "customerName": "M/s ALI & SONS OIL-FIELD SUPPLIES & SERVICES\nCOMPANY OWNED BY ALI & SONS HOLDING COMPANY\nPO.BOX: 915, ABU DHABI,\nUNITED ARAB EMIRATES.",
+    "itemName": "Stripper Rubber",
+    "sizeQty": "OD350mm×265mmHtx ID 80 - 04 Pcs",
+    "identNumber": "104815 : 1 to 4",
+    "specification": "ASTM D 2000 M5AA 710 A13 B33 G21",
+    "tempCapability": "-30°C to +80°C",
+    "soRefNo": "104815",
+    "doRefDate": "80135287 dt: 07.05.2026",
+    "selectedCompoundId": "comp-orf-ai052",
+    "compoundName": "AI052 FB: 5792",
+    "polymer": "Synthetic / Nitrile Elastomer (BS EN 10204 3.1)",
+    "shelfLife": "As per QF-QC-070; Rev.2",
+    "properties": [
+      {
+        "id": "p1",
+        "description": "1.0 Hardness.",
+        "testMethod": "ISO 7619",
+        "unit": "Shore A",
+        "specification": "70±5",
+        "observedValue": "71"
+      },
+      {
+        "id": "p2",
+        "description": "2.0 Tensile Strength, min.",
+        "testMethod": "ISO 37",
+        "unit": "MPa",
+        "specification": "10",
+        "observedValue": "11.42"
+      },
+      {
+        "id": "p3",
+        "description": "3.0 Elongation at Break, min.",
+        "testMethod": "ISO 37",
+        "unit": "%",
+        "specification": "250",
+        "observedValue": "458.7"
+      },
+      {
+        "id": "p4",
+        "description": "4.0 Compression set, Max. (22 hrs @ 70°C)",
+        "testMethod": "ISO 815",
+        "unit": "%",
+        "specification": "35",
+        "observedValue": "22.92"
+      },
+      {
+        "id": "p5",
+        "description": "5.0 Accelerated ageing resistance (70hrs @ 70°C)",
+        "testMethod": "ISO 188",
+        "unit": "—",
+        "specification": "—",
+        "observedValue": "—"
+      },
+      {
+        "id": "p5_1",
+        "description": "  5.1 Change in Hardness, Max.",
+        "testMethod": "ISO 7619",
+        "unit": "Shore A",
+        "specification": "+10",
+        "observedValue": "+3"
+      },
+      {
+        "id": "p5_2",
+        "description": "  5.2 Change in Tensile Strength, Max.",
+        "testMethod": "ISO 37",
+        "unit": "%",
+        "specification": "-25",
+        "observedValue": "-1.48"
+      },
+      {
+        "id": "p5_3",
+        "description": "  5.3 Change in Elongation @ break, Max.",
+        "testMethod": "ISO 37",
+        "unit": "%",
+        "specification": "-25",
+        "observedValue": "-11.53"
+      },
+      {
+        "id": "p6",
+        "description": "6.0 Tear Strength, Min.",
+        "testMethod": "ISO 34-1 Die C",
+        "unit": "kN/m",
+        "specification": "26",
+        "observedValue": "36.8"
+      }
+    ],
+    "id": "mtc-1785251412131",
+    "createdAt": "2026-07-28T15:10:12.131Z"
+  },
+  {
+    "certNo": "TC-D-0001-26",
+    "certDate": "28.07.2026",
+    "refNo": "2304-26",
+    "poRefDate": "441266000726 dated 27.04.2026",
+    "customerName": "M/s ALI & SONS OIL-FIELD SUPPLIES & SERVICES\nCOMPANY OWNED BY ALI & SONS HOLDING COMPANY\nPO.BOX: 915, ABU DHABI,\nUNITED ARAB EMIRATES.",
+    "itemName": "Stripper Rubber",
+    "sizeQty": "OD350mm×265mmHtx ID 80 - 04 Pcs",
+    "identNumber": "104815 : 1 to 4",
+    "specification": "ASTM D 2000 M5AA 710 A13 B33 G21",
+    "tempCapability": "-30°C to +80°C",
+    "soRefNo": "104815",
+    "doRefDate": "80135287 dt: 07.05.2026",
+    "selectedCompoundId": "comp-orf-ai052",
+    "compoundName": "AI052 FB: 5792",
+    "polymer": "Synthetic / Nitrile Elastomer (BS EN 10204 3.1)",
+    "shelfLife": "As per QF-QC-070; Rev.2",
+    "properties": [
+      {
+        "id": "p1",
+        "description": "1.0 Hardness.",
+        "testMethod": "ISO 7619",
+        "unit": "Shore A",
+        "specification": "70±5",
+        "observedValue": "71"
+      },
+      {
+        "id": "p2",
+        "description": "2.0 Tensile Strength, min.",
+        "testMethod": "ISO 37",
+        "unit": "MPa",
+        "specification": "10",
+        "observedValue": "11.42"
+      },
+      {
+        "id": "p3",
+        "description": "3.0 Elongation at Break, min.",
+        "testMethod": "ISO 37",
+        "unit": "%",
+        "specification": "250",
+        "observedValue": "458.7"
+      },
+      {
+        "id": "p4",
+        "description": "4.0 Compression set, Max. (22 hrs @ 70°C)",
+        "testMethod": "ISO 815",
+        "unit": "%",
+        "specification": "35",
+        "observedValue": "22.92"
+      },
+      {
+        "id": "p5",
+        "description": "5.0 Accelerated ageing resistance (70hrs @ 70°C)",
+        "testMethod": "ISO 188",
+        "unit": "—",
+        "specification": "—",
+        "observedValue": "—"
+      },
+      {
+        "id": "p5_1",
+        "description": "  5.1 Change in Hardness, Max.",
+        "testMethod": "ISO 7619",
+        "unit": "Shore A",
+        "specification": "+10",
+        "observedValue": "+3"
+      },
+      {
+        "id": "p5_2",
+        "description": "  5.2 Change in Tensile Strength, Max.",
+        "testMethod": "ISO 37",
+        "unit": "%",
+        "specification": "-25",
+        "observedValue": "-1.48"
+      },
+      {
+        "id": "p5_3",
+        "description": "  5.3 Change in Elongation @ break, Max.",
+        "testMethod": "ISO 37",
+        "unit": "%",
+        "specification": "-25",
+        "observedValue": "-11.53"
+      },
+      {
+        "id": "p6",
+        "description": "6.0 Tear Strength, Min.",
+        "testMethod": "ISO 34-1 Die C",
+        "unit": "kN/m",
+        "specification": "26",
+        "observedValue": "36.8"
+      }
+    ],
+    "id": "mtc-1785251397237",
+    "createdAt": "2026-07-28T15:09:57.238Z"
+  }
+]

@@ -1,0 +1,48 @@
+-- ===================================================
+-- OCEANRUB ERP DATABASE SCHEMA (TablePlus Compatible)
+-- Connection Path: /Users/nihalapp/Documents/oceanrub-be/database.sqlite
+-- ===================================================
+
+CREATE TABLE IF NOT EXISTS compounds (
+    id TEXT PRIMARY KEY,
+    name TEXT NOT NULL,
+    polymer TEXT,
+    shelf_life TEXT,
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS compound_properties (
+    id TEXT PRIMARY KEY,
+    compound_id TEXT NOT NULL,
+    description TEXT NOT NULL,
+    test_method TEXT,
+    unit TEXT,
+    specification TEXT,
+    observed_value TEXT,
+    FOREIGN KEY(compound_id) REFERENCES compounds(id) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS certificates (
+    id TEXT PRIMARY KEY,
+    cert_no TEXT UNIQUE NOT NULL,
+    cert_date TEXT NOT NULL,
+    ref_no TEXT NOT NULL,
+    customer_name TEXT,
+    item_name TEXT NOT NULL,
+    compound_id TEXT,
+    compound_name TEXT,
+    polymer TEXT,
+    shelf_life TEXT,
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS certificate_properties (
+    id TEXT PRIMARY KEY,
+    certificate_id TEXT NOT NULL,
+    description TEXT,
+    test_method TEXT,
+    unit TEXT,
+    specification TEXT,
+    observed_value TEXT,
+    FOREIGN KEY(certificate_id) REFERENCES certificates(id) ON DELETE CASCADE
+);

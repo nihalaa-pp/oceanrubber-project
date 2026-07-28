@@ -1,0 +1,20 @@
+# Node modules
+node_modules/
+oceanrub-be/node_modules/
+oceanrub-fe/node_modules/
+
+# Build outputs
+dist/
+oceanrub-fe/dist/
+build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+oceanrub-be/.env
+oceanrub-fe/.env
+
+# OS files
+.DS_Store
+*.log

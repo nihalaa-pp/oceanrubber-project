@@ -1,0 +1,30 @@
+[
+  {
+    "id": "comp-orf-ai052",
+    "name": "AI052 FB: 5792 (High Performance Rubber)",
+    "polymer": "Synthetic / Nitrile Elastomer (BS EN 10204 3.1)",
+    "shelfLife": "As per QF-QC-070; Rev.2",
+    "properties": [
+      { "id": "p1", "description": "1.0 Hardness.", "testMethod": "ISO 7619", "unit": "Shore A", "specification": "70±5", "observedValue": "71" },
+      { "id": "p2", "description": "2.0 Tensile Strength, min.", "testMethod": "ISO 37", "unit": "MPa", "specification": "10", "observedValue": "11.42" },
+      { "id": "p3", "description": "3.0 Elongation at Break, min.", "testMethod": "ISO 37", "unit": "%", "specification": "250", "observedValue": "458.7" },
+      { "id": "p4", "description": "4.0 Compression set, Max. (22 hrs @ 70°C)", "testMethod": "ISO 815", "unit": "%", "specification": "35", "observedValue": "22.92" },
+      { "id": "p5", "description": "5.0 Accelerated ageing resistance (70hrs @ 70°C)", "testMethod": "ISO 188", "unit": "—", "specification": "—", "observedValue": "—" },
+      { "id": "p5_1", "description": "  5.1 Change in Hardness, Max.", "testMethod": "ISO 7619", "unit": "Shore A", "specification": "+10", "observedValue": "+3" },
+      { "id": "p5_2", "description": "  5.2 Change in Tensile Strength, Max.", "testMethod": "ISO 37", "unit": "%", "specification": "-25", "observedValue": "-1.48" },
+      { "id": "p5_3", "description": "  5.3 Change in Elongation @ break, Max.", "testMethod": "ISO 37", "unit": "%", "specification": "-25", "observedValue": "-11.53" },
+      { "id": "p6", "description": "6.0 Tear Strength, Min.", "testMethod": "ISO 34-1 Die C", "unit": "kN/m", "specification": "26", "observedValue": "36.8" }
+    ]
+  },
+  {
+    "id": "comp-1",
+    "name": "EPDM 70 Shore A (Grade: ORF-EP-70)",
+    "polymer": "Ethylene Propylene Diene Monomer (EPDM)",
+    "shelfLife": "10 Years (ISO 2230 Storage Guidelines)",
+    "properties": [
+      { "id": "p1", "description": "Polymer Identification", "testMethod": "FTIR / ISO 4650", "unit": "-", "specification": "EPDM Rubber", "observedValue": "Confirms EPDM" },
+      { "id": "p2", "description": "Hardness", "testMethod": "ASTM D2240", "unit": "Shore A", "specification": "70 ± 5", "observedValue": "71" },
+      { "id": "p3", "description": "Tensile Strength", "testMethod": "ASTM D412", "unit": "MPa", "specification": "Min 12.0", "observedValue": "14.2" }
+    ]
+  }
+]
