@@ -1,4 +1,8 @@
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:3000/api';
+const defaultBase = typeof window !== 'undefined' && window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1'
+  ? 'https://oceanrubber-project.onrender.com/api'
+  : 'http://127.0.0.1:3000/api';
+
+const API_BASE = import.meta.env.VITE_API_BASE_URL || defaultBase;
 
 export const fetchCompounds = async () => {
   try {
