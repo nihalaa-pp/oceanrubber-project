@@ -23,7 +23,7 @@ const loadEnv = () => {
 loadEnv();
 
 const PORT = process.env.PORT || 3000;
-const HOST = process.env.HOST || '127.0.0.1';
+const HOST = process.env.HOST || '0.0.0.0';
 const DB_FILE = path.join(__dirname, process.env.DB_PATH || 'database.sqlite');
 const PUBLIC_DIR = path.join(__dirname, 'public');
 
