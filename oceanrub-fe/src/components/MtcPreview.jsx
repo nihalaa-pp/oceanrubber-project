@@ -65,16 +65,6 @@ const MtcPreview = ({ formData }) => {
                 <div className="mtc-company-sub">
                   OILFIELD SUPPLIES & SERVICES
                 </div>
-                <div
-                  style={{
-                    fontSize: "9px",
-                    color: "#1d4ed8",
-                    fontWeight: "bold",
-                    marginTop: "2px",
-                  }}
-                >
-                  A MEMBER OF AL SULAIMANI HOLDING COMPANY
-                </div>
               </td>
               <td
                 style={{
